@@ -23,6 +23,7 @@ and each plugin can be enabled as needed.
 
 ## Plugins
 
+* `0rtt`: Verifies the site advertises TLS 1.3 0-RTT (Early Data) support
 * `analytics`: Verifies that analytics services send beacons for the page hit
 * `asset-compression`: Verifies that specific types of content are compressed with
    the required method
@@ -72,6 +73,10 @@ Example configuration below:
     "postLoadSleep": 2000,
     "reloadAll": false,
     "plugins": {
+        "0rtt": {
+            // connection timeout (ms)
+            "timeout": 10000
+        },
         "basic": {},
         "analytics": {
             "require": [
@@ -219,6 +224,8 @@ Global options:
 
 ## Version History
 
+* v0.3.0 - 2026-12-22
+  * `0rtt` plugin added
 * v0.2.27 - 2024-08-28
   * `rss` Does retries
 * v0.2.25 - 2024-08-01
@@ -293,3 +300,7 @@ Global options:
   * `opengraph`: Only run `testImage` if the URL exists
   * `pwa`: Option to disable ServiceWorker detection
 * v0.1.0 - 2018-03-04: Initial version
+
+## AI Disclosure
+
+Versions `v0.3.0` and later were written with the assistance of AI.  All changes are reviewed, tested and supported by the author.
