@@ -1,10 +1,10 @@
 # Puppetarazzi
 
-v0.2.24
+v0.3.0
 
-Copyright 2020 Nic Jansma
+Copyright 2026 Nic Jansma
 
-http://nicj.net
+https://nicj.net
 
 Licensed under the MIT license
 
